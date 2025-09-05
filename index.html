@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Ropa - Tienda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>La Ropa</h1>
+    <div class="cart-icon" id="cart-btn">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Moda urbana — colecciones</h2>
+      <p>Compra ropa original y con estilo.</p>
+    </section>
+
+    <section class="filters">
+      <input id="search" placeholder="Buscar por nombre..." />
+      <select id="sort">
+        <option value="default">Ordenar: defecto</option>
+        <option value="price-asc">Precio: menor a mayor</option>
+        <option value="price-desc">Precio: mayor a menor</option>
+      </select>
+    </section>
+
+    <section id="products" class="products-grid"></section>
+
+    <section id="cart-modal" class="cart-modal hidden">
+      <div class="cart-content">
+        <button id="close-cart">Cerrar ✖</button>
+        <h3>Carrito</h3>
+        <ul id="cart-items"></ul>
+        <div class="cart-footer">
+          <div>Total: S/ <span id="cart-total">0.00</span></div>
+          <button id="checkout">Pagar (simulado)</button>
+          <button id="clear-cart" class="secondary">Vaciar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© La Ropa - Tienda demo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
